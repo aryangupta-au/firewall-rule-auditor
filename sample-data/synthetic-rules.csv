@@ -1,0 +1,7 @@
+name,position,direction,action,protocol,source,destination,port,logging,owner,justification,expiry_date,hit_count,last_hit_days_ago
+Allow HTTPS to public website,10,inbound,allow,tcp,any,10.0.1.10/32,443,yes,Web platform team,Public website (CHG-1001),2027-12-31,152340,0
+Allow SSH from office VPN,20,inbound,allow,tcp,10.0.9.0/24,10.0.1.20/32,22,yes,Network team,Administration via VPN,2027-12-31,640,0
+Allow RDP to finance server,30,inbound,allow,tcp,any,10.0.2.15/32,3389,yes,Finance IT,Vendor support access,2027-06-30,96,5
+Allow MySQL from analytics vendor,40,inbound,allow,tcp,198.51.100.0/24,10.0.4.10/32,3306,yes,Data team,Vendor reporting extract,2027-06-30,44,3
+Temporary vendor portal access,50,inbound,allow,tcp,203.0.113.50/32,10.0.5.20/32,8443,yes,Projects,Migration project (temporary),2026-11-26,0,200
+Deny all inbound,1000,inbound,deny,any,any,any,any,yes,Network team,Default deny posture,2027-12-31,0,

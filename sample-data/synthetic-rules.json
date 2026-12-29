@@ -1,0 +1,67 @@
+{
+  "note": "Synthetic sample rules for demonstration. Public addresses use RFC 5737 documentation ranges.",
+  "rules": [
+    {
+      "name": "Allow HTTPS to public website",
+      "position": 10,
+      "direction": "inbound",
+      "action": "allow",
+      "protocol": "tcp",
+      "source_cidr": "any",
+      "dest_cidr": "10.0.1.10/32",
+      "port": 443,
+      "logging": true,
+      "owner": "Web platform team",
+      "justification": "Public website (CHG-1001)",
+      "expiry_date": "2027-12-31",
+      "hit_count": 152340,
+      "last_hit_days_ago": 0
+    },
+    {
+      "name": "Allow DNS to internal resolver",
+      "position": 20,
+      "direction": "outbound",
+      "action": "allow",
+      "protocol": "udp",
+      "source_cidr": "10.0.0.0/16",
+      "dest_cidr": "10.0.0.53/32",
+      "port": 53,
+      "logging": true,
+      "owner": "Network team",
+      "justification": "Internal DNS resolution",
+      "expiry_date": "2027-12-31",
+      "hit_count": 88231,
+      "last_hit_days_ago": 0
+    },
+    {
+      "name": "TEMP allow all for troubleshooting",
+      "position": 900,
+      "direction": "inbound",
+      "action": "allow",
+      "protocol": "any",
+      "source_cidr": "any",
+      "dest_cidr": "any",
+      "port": "any",
+      "logging": false,
+      "owner": "",
+      "justification": "",
+      "hit_count": 99999,
+      "last_hit_days_ago": 0
+    },
+    {
+      "name": "Deny all inbound",
+      "position": 1000,
+      "direction": "inbound",
+      "action": "deny",
+      "protocol": "any",
+      "source_cidr": "any",
+      "dest_cidr": "any",
+      "port": "any",
+      "logging": true,
+      "owner": "Network team",
+      "justification": "Default deny posture",
+      "expiry_date": "2027-12-31",
+      "hit_count": 0
+    }
+  ]
+}

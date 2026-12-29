@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Firewall Rule Auditor banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f33"/>
+      <stop offset="1" stop-color="#0f2a43"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14b8a6"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <!-- brick wall motif -->
+  <g fill="none" stroke="#1d3f5f" stroke-width="2">
+    <path d="M760 40h400M760 110h400M760 180h400M760 250h400M760 320h400"/>
+    <path d="M840 40v70M1000 40v70M920 110v70M1080 110v70M840 180v70M1000 180v70M920 250v70M1080 250v70"/>
+  </g>
+  <!-- shield -->
+  <g transform="translate(70,70)">
+    <path d="M70 0 L140 26 V92 C140 150 108 190 70 214 C32 190 0 150 0 92 V26 Z" fill="#0e2c47" stroke="url(#accent)" stroke-width="5"/>
+    <path d="M38 104 L62 128 L104 72" fill="none" stroke="#2dd4bf" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="260" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Firewall Rule Auditor</text>
+  <text x="262" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#bcd7f5">Find risky, shadowed and stale rules before attackers do.</text>
+  <g font-family="Consolas, monospace" font-size="19">
+    <rect x="262" y="205" width="560" height="34" rx="7" fill="#123354"/>
+    <text x="280" y="228" fill="#fda4af">CRITICAL  any -&gt; any : any   TEMP allow all</text>
+    <rect x="262" y="249" width="560" height="34" rx="7" fill="#123354"/>
+    <text x="280" y="272" fill="#fcd34d">HIGH      45.0.0.0/8 -&gt; SMB/445 exposed</text>
+    <rect x="262" y="293" width="560" height="34" rx="7" fill="#123354"/>
+    <text x="280" y="316" fill="#7dd3fc">MEDIUM    rule expired 30 days ago, still enabled</text>
+  </g>
+  <rect x="262" y="188" width="120" height="5" rx="2.5" fill="url(#accent)"/>
+</svg>

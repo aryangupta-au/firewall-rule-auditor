@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local databases and reports
+*.db
+*.sqlite3
+report.html
+report.json
+
+# Node / dashboard
+node_modules/
+dashboard/dist/
+
+# Tooling and OS
+.pytest_cache/
+.coverage
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets
+.env
+*.env

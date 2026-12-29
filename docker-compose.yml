@@ -1,0 +1,14 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Demo token for local use only — set a real secret outside local dev.
+      FIREWALL_AUDITOR_TOKEN: ${FIREWALL_AUDITOR_TOKEN:-dev-token-change-me}
+    volumes:
+      - auditor-data:/data
+    restart: unless-stopped
+
+volumes:
+  auditor-data:
